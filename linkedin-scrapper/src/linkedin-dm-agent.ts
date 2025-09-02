@@ -270,7 +270,7 @@ export const scrollConversationList = createTool({
       
       console.log(`📜 [SCROLL_CONVERSATIONS] Starting ${scrollAttempts} scroll attempts with ${maxStableAttempts} max stable attempts...`);
       
-      for (let i = 0; i < 1; i++) {
+      for (let i = 0; i < scrollAttempts; i++) {
         console.log(`🔄 [SCROLL_CONVERSATIONS] Scroll attempt ${i + 1}/${scrollAttempts}`);
         
         try {
